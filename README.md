@@ -1,5 +1,22 @@
 # 💫 About Me:
- I’m currently working on<br><br>Scalable Web Applications<br><br>Backend System Design Projects<br><br>Building Clean & Maintainable Software Architectures<br><br> I’m looking to collaborate on<br><br>Full Stack Development Projects<br><br>Open Source Contributions<br><br>Backend / API Development<br><br> I’m looking for help with<br><br>System Design (Low-Level & High-Level)<br><br>Writing Production-Ready Code<br><br>Performance Optimization<br><br> I’m currently learning<br><br>Data Structures & Algorithms (Deep Dive)<br><br>Object-Oriented Design Principles<br><br>Cloud & Deployment (AWS / DevOps Basics)<br><br>Database Optimization<br><br> Ask me about<br><br>C++ or JAVA & Problem Solving<br><br>JavaScript & Frontend Basics<br><br>Backend Fundamentals<br><br>Software Development Best Practices<br><br> Fun fact<br><br>I enjoy turning complex problems into clean and efficient solutions.<br><br>I prefer building real-world systems over just theoretical learning.
+ I’m currently working on<br><br>
+Scalable Web Apps & Backend System Design<br><br>
+
+I’m looking to collaborate on<br><br>
+Full Stack & API Development Projects<br><br>
+
+I’m looking for help with<br><br>
+System Design & Production-Ready Code<br><br>
+
+I’m currently learning<br><br>
+DSA, OOP, Cloud (AWS), Database Optimization<br><br>
+
+Ask me about<br><br>
+C++ / Java, JavaScript, Backend Fundamentals<br><br>
+
+Fun fact<br><br>
+I love turning complex problems into clean, efficient systems.
+
 
 
 ## 🌐 Socials:
